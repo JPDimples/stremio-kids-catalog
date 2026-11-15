@@ -14,6 +14,19 @@
    ]
   },
   {
+   "id": "tt0069576",
+   "type": "series",
+   "name": "Doraemon",
+   "poster": "https://image.tmdb.org/t/p/w500/bHMqPDsW7Lb71CVHXq4PuEvQ4NY.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1979",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
    "id": "tt2771780",
    "type": "series",
    "name": "Teen Titans Go!",
@@ -52,19 +65,6 @@
    ]
   },
   {
-   "id": "tt0069576",
-   "type": "series",
-   "name": "Doraemon",
-   "poster": "https://image.tmdb.org/t/p/w500/bHMqPDsW7Lb71CVHXq4PuEvQ4NY.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1979",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
    "id": "tt0463398",
    "type": "series",
    "name": "Dancing with the Stars",
@@ -90,19 +90,6 @@
    ]
   },
   {
-   "id": "tt0052451",
-   "type": "series",
-   "name": "Bonanza",
-   "poster": "https://image.tmdb.org/t/p/w500/wQ1iVrG871anxkEUwWTRdPRi0j1.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1959",
-   "genres": [
-    "Western",
-    "Action & Adventure",
-    "Drama"
-   ]
-  },
-  {
    "id": "tt5622316",
    "type": "series",
    "name": "The Chosen",
@@ -112,6 +99,32 @@
    "genres": [
     "Action & Adventure",
     "Family",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0484918",
+   "type": "series",
+   "name": "Ulice",
+   "poster": "https://image.tmdb.org/t/p/w500/zBEHcmVe87YjfI8SmIYkiDtX35I.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0052451",
+   "type": "series",
+   "name": "Bonanza",
+   "poster": "https://image.tmdb.org/t/p/w500/wQ1iVrG871anxkEUwWTRdPRi0j1.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "genres": [
+    "Western",
+    "Action & Adventure",
     "Drama"
    ]
   },
@@ -129,40 +142,41 @@
    ]
   },
   {
-   "id": "tt35854736",
+   "id": "tt0165598",
    "type": "series",
-   "name": "Avatar: Seven Havens",
-   "poster": "https://image.tmdb.org/t/p/w500/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
+   "name": "That '70s Show",
+   "poster": "https://image.tmdb.org/t/p/w500/laEZvTqM80UaplUaDSCCbWhlyEV.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "1998",
    "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0484918",
-   "type": "series",
-   "name": "Ulice",
-   "poster": "https://image.tmdb.org/t/p/w500/zBEHcmVe87YjfI8SmIYkiDtX35I.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "genres": [
-    "Drama",
     "Comedy",
-    "Family"
+    "Family",
+    "Drama"
    ]
   },
   {
-   "id": "tt0106080",
+   "id": "tt0105986",
    "type": "series",
-   "name": "The Nanny",
-   "poster": "https://image.tmdb.org/t/p/w500/4syShXMjaPAP3mG81ekhruv94sd.jpg",
+   "name": "Diagnosis: Murder",
+   "poster": "https://image.tmdb.org/t/p/w500/5yhozeY2KgYXQQE9kfbiIyypYiI.jpg",
    "posterShape": "poster",
    "releaseInfo": "1993",
    "genres": [
-    "Comedy",
+    "Drama",
+    "Family",
+    "Mystery"
+   ]
+  },
+  {
+   "id": "tt0088580",
+   "type": "series",
+   "name": "Neighbours",
+   "poster": "https://image.tmdb.org/t/p/w500/bXY78bQsKCIiD17Sr6yO4wLIXqS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "genres": [
+    "Soap",
+    "Drama",
     "Family"
    ]
   },
@@ -180,6 +194,18 @@
    ]
   },
   {
+   "id": "tt0106080",
+   "type": "series",
+   "name": "The Nanny",
+   "poster": "https://image.tmdb.org/t/p/w500/4syShXMjaPAP3mG81ekhruv94sd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "genres": [
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
    "id": "tt0071007",
    "type": "series",
    "name": "Little House on the Prairie",
@@ -193,54 +219,13 @@
    ]
   },
   {
-   "id": "tt0105986",
+   "id": "tt0051257",
    "type": "series",
-   "name": "Diagnosis: Murder",
-   "poster": "https://image.tmdb.org/t/p/w500/5yhozeY2KgYXQQE9kfbiIyypYiI.jpg",
+   "name": "Blue Peter",
+   "poster": "https://image.tmdb.org/t/p/w500/qONA6QgXZsqwDNzqv6sLLMicJnU.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1993",
+   "releaseInfo": "1958",
    "genres": [
-    "Drama",
-    "Family",
-    "Mystery"
-   ]
-  },
-  {
-   "id": "tt0165598",
-   "type": "series",
-   "name": "That '70s Show",
-   "poster": "https://image.tmdb.org/t/p/w500/laEZvTqM80UaplUaDSCCbWhlyEV.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0050073",
-   "type": "series",
-   "name": "Wagon Train",
-   "poster": "https://image.tmdb.org/t/p/w500/csC6kMTKWmOcy9nKZEgdwd7Frb9.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1957",
-   "genres": [
-    "Western",
-    "Drama",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0088580",
-   "type": "series",
-   "name": "Neighbours",
-   "poster": "https://image.tmdb.org/t/p/w500/bXY78bQsKCIiD17Sr6yO4wLIXqS.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "genres": [
-    "Soap",
-    "Drama",
     "Family"
    ]
   },
@@ -258,6 +243,19 @@
    ]
   },
   {
+   "id": "tt0050073",
+   "type": "series",
+   "name": "Wagon Train",
+   "poster": "https://image.tmdb.org/t/p/w500/csC6kMTKWmOcy9nKZEgdwd7Frb9.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1957",
+   "genres": [
+    "Western",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
    "id": "tt0086687",
    "type": "series",
    "name": "The Cosby Show",
@@ -270,27 +268,16 @@
    ]
   },
   {
-   "id": "tt9018736",
+   "id": "tt35854736",
    "type": "series",
-   "name": "Avatar: The Last Airbender",
-   "poster": "https://image.tmdb.org/t/p/w500/lzZpWEaqzP0qVA5nkCc5ASbNcSy.jpg",
+   "name": "Avatar: Seven Havens",
+   "poster": "https://image.tmdb.org/t/p/w500/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2024",
+   "releaseInfo": "2026",
    "genres": [
+    "Animation",
     "Action & Adventure",
-    "Sci-Fi & Fantasy",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0051257",
-   "type": "series",
-   "name": "Blue Peter",
-   "poster": "https://image.tmdb.org/t/p/w500/qONA6QgXZsqwDNzqv6sLLMicJnU.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1958",
-   "genres": [
-    "Family"
+    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -319,29 +306,16 @@
    ]
   },
   {
-   "id": "tt0115082",
+   "id": "tt3042608",
    "type": "series",
-   "name": "3rd Rock from the Sun",
-   "poster": "https://image.tmdb.org/t/p/w500/sUB4lZghNnwQywKqgjIfJsyBqI2.jpg",
+   "name": "Uncle Grandpa",
+   "poster": "https://image.tmdb.org/t/p/w500/zLVOgigPMsd2hkwmcY5AqNhqgcn.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1996",
+   "releaseInfo": "2013",
    "genres": [
-    "Family",
-    "Sci-Fi & Fantasy",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0051308",
-   "type": "series",
-   "name": "The Rifleman",
-   "poster": "https://image.tmdb.org/t/p/w500/tYf5Sc83chWG2nBlo5xKdpBBwlI.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1958",
-   "genres": [
-    "Action & Adventure",
-    "Western",
-    "Family"
+    "Comedy",
+    "Animation",
+    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -358,6 +332,32 @@
    ]
   },
   {
+   "id": "tt0115082",
+   "type": "series",
+   "name": "3rd Rock from the Sun",
+   "poster": "https://image.tmdb.org/t/p/w500/sUB4lZghNnwQywKqgjIfJsyBqI2.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "genres": [
+    "Family",
+    "Sci-Fi & Fantasy",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt9018736",
+   "type": "series",
+   "name": "Avatar: The Last Airbender",
+   "poster": "https://image.tmdb.org/t/p/w500/lzZpWEaqzP0qVA5nkCc5ASbNcSy.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy",
+    "Drama"
+   ]
+  },
+  {
    "id": "tt0083413",
    "type": "series",
    "name": "Family Ties",
@@ -371,16 +371,16 @@
    ]
   },
   {
-   "id": "tt3042608",
+   "id": "tt0051308",
    "type": "series",
-   "name": "Uncle Grandpa",
-   "poster": "https://image.tmdb.org/t/p/w500/zLVOgigPMsd2hkwmcY5AqNhqgcn.jpg",
+   "name": "The Rifleman",
+   "poster": "https://image.tmdb.org/t/p/w500/tYf5Sc83chWG2nBlo5xKdpBBwlI.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2013",
+   "releaseInfo": "1958",
    "genres": [
-    "Comedy",
-    "Animation",
-    "Sci-Fi & Fantasy"
+    "Action & Adventure",
+    "Western",
+    "Family"
    ]
   },
   {
@@ -410,19 +410,6 @@
    ]
   },
   {
-   "id": "tt12324366",
-   "type": "series",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy",
-    "Drama"
-   ]
-  },
-  {
    "id": "tt0108968",
    "type": "series",
    "name": "Touched by an Angel",
@@ -445,18 +432,6 @@
    "genres": [
     "Comedy",
     "Family"
-   ]
-  },
-  {
-   "id": "tt3986586",
-   "type": "series",
-   "name": "Fuller House",
-   "poster": "https://image.tmdb.org/t/p/w500/n4ZZB471d2UueUFEaOWnKetCxnY.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "genres": [
-    "Family",
-    "Comedy"
    ]
   },
   {
@@ -484,29 +459,15 @@
    ]
   },
   {
-   "id": "tt0086730",
+   "id": "tt3986586",
    "type": "series",
-   "name": "Highway to Heaven",
-   "poster": "https://image.tmdb.org/t/p/w500/mcAqVE5RY2KBA9JYC1wqb37wquB.jpg",
+   "name": "Fuller House",
+   "poster": "https://image.tmdb.org/t/p/w500/n4ZZB471d2UueUFEaOWnKetCxnY.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1984",
+   "releaseInfo": "2016",
    "genres": [
     "Family",
-    "Drama",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt10436228",
-   "type": "series",
-   "name": "Jurassic World Camp Cretaceous",
-   "poster": "https://image.tmdb.org/t/p/w500/pwte1p4ZySI1qAVSVdSTRKjuIAa.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2020",
-   "genres": [
-    "Animation",
-    "Kids",
-    "Action & Adventure"
+    "Comedy"
    ]
   },
   {
@@ -522,39 +483,28 @@
    ]
   },
   {
-   "id": "tt0098800",
+   "id": "tt0086730",
    "type": "series",
-   "name": "The Fresh Prince of Bel-Air",
-   "poster": "https://image.tmdb.org/t/p/w500/fJXzwxCVr2TEkhhKRKcih9o5DYK.jpg",
+   "name": "Highway to Heaven",
+   "poster": "https://image.tmdb.org/t/p/w500/mcAqVE5RY2KBA9JYC1wqb37wquB.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1990",
+   "releaseInfo": "1984",
    "genres": [
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0108927",
-   "type": "series",
-   "name": "Sister, Sister",
-   "poster": "https://image.tmdb.org/t/p/w500/fzJHEbfgRM5uJaon5AVxwJxFMSF.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "genres": [
-    "Comedy",
     "Family",
-    "Kids"
+    "Drama",
+    "Sci-Fi & Fantasy"
    ]
   },
   {
-   "id": "tt0047706",
+   "id": "tt1726839",
    "type": "series",
-   "name": "The Adventures of Robin Hood",
-   "poster": "https://image.tmdb.org/t/p/w500/pq9OFrz6ka9BHYQJgnHu0MOuCZf.jpg",
+   "name": "The Looney Tunes Show",
+   "poster": "https://image.tmdb.org/t/p/w500/bZWdejWhkgJmXjdQ70DjiJS7v7O.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1955",
+   "releaseInfo": "2011",
    "genres": [
-    "Action & Adventure",
+    "Animation",
+    "Comedy",
     "Family"
    ]
   },
@@ -571,14 +521,13 @@
    ]
   },
   {
-   "id": "tt1726839",
+   "id": "tt0098800",
    "type": "series",
-   "name": "The Looney Tunes Show",
-   "poster": "https://image.tmdb.org/t/p/w500/bZWdejWhkgJmXjdQ70DjiJS7v7O.jpg",
+   "name": "The Fresh Prince of Bel-Air",
+   "poster": "https://image.tmdb.org/t/p/w500/fJXzwxCVr2TEkhhKRKcih9o5DYK.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "1990",
    "genres": [
-    "Animation",
     "Comedy",
     "Family"
    ]
@@ -597,66 +546,15 @@
    ]
   },
   {
-   "id": "tt0491603",
+   "id": "tt0047706",
    "type": "series",
-   "name": "H2O: Just Add Water",
-   "poster": "https://image.tmdb.org/t/p/w500/2z4IKatNXHSDIC2XJgedTS4dsEo.jpg",
+   "name": "The Adventures of Robin Hood",
+   "poster": "https://image.tmdb.org/t/p/w500/pq9OFrz6ka9BHYQJgnHu0MOuCZf.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2006",
+   "releaseInfo": "1955",
    "genres": [
-    "Drama",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0115221",
-   "type": "series",
-   "name": "The Jamie Foxx Show",
-   "poster": "https://image.tmdb.org/t/p/w500/75rRmOm7jfGdxhYeg36mgnetYJS.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
-   "genres": [
-    "Comedy",
+    "Action & Adventure",
     "Family"
-   ]
-  },
-  {
-   "id": "tt0775405",
-   "type": "series",
-   "name": "WWE Saturday Night's Main Event",
-   "poster": "https://image.tmdb.org/t/p/w500/fHC5OJt0lQEGqRYA9noy4u7xgVH.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "genres": [
-    "Drama",
-    "Family",
-    "Action & Adventure"
-   ]
-  },
-  {
-   "id": "tt0101050",
-   "type": "series",
-   "name": "Blossom",
-   "poster": "https://image.tmdb.org/t/p/w500/qZVQ73nf4N43LLvKzs0cSkXRne5.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0255734",
-   "type": "series",
-   "name": "Grounded for Life",
-   "poster": "https://image.tmdb.org/t/p/w500/sbcNGnpZsvZUuyHlGZ5LBbaEH6m.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "genres": [
-    "Family",
-    "Comedy"
    ]
   },
   {
@@ -672,15 +570,16 @@
    ]
   },
   {
-   "id": "tt0319930",
+   "id": "tt10436228",
    "type": "series",
-   "name": "American Dreams",
-   "poster": "https://image.tmdb.org/t/p/w500/pr3WcVn1i7mKwae84MCOW0vpLYc.jpg",
+   "name": "Jurassic World Camp Cretaceous",
+   "poster": "https://image.tmdb.org/t/p/w500/pwte1p4ZySI1qAVSVdSTRKjuIAa.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "2020",
    "genres": [
-    "Drama",
-    "Family"
+    "Animation",
+    "Kids",
+    "Action & Adventure"
    ]
   },
   {
@@ -696,65 +595,13 @@
    ]
   },
   {
-   "id": "tt12299696",
+   "id": "tt0115221",
    "type": "series",
-   "name": "Tokyo Mew Mew New",
-   "poster": "https://image.tmdb.org/t/p/w500/mTMyfBtlFB8mYs5vxa5CoIP4m2i.jpg",
+   "name": "The Jamie Foxx Show",
+   "poster": "https://image.tmdb.org/t/p/w500/75rRmOm7jfGdxhYeg36mgnetYJS.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2022",
+   "releaseInfo": "1996",
    "genres": [
-    "Animation",
-    "Family",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0077053",
-   "type": "series",
-   "name": "Mork & Mindy",
-   "poster": "https://image.tmdb.org/t/p/w500/6qZsNHd5Kafc9AMQyKR5W6RRqIf.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1978",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0065333",
-   "type": "series",
-   "name": "The Partridge Family",
-   "poster": "https://image.tmdb.org/t/p/w500/9NMfghSXtPjOOIpbS7oQPQlkMS4.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1970",
-   "genres": [
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0329934",
-   "type": "series",
-   "name": "Sue Thomas: F.B.Eye",
-   "poster": "https://image.tmdb.org/t/p/w500/5tHDB8vSOk6WB0rFufFUILxBKZz.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Family",
-    "Drama",
-    "Crime"
-   ]
-  },
-  {
-   "id": "tt0088478",
-   "type": "series",
-   "name": "Amazing Stories",
-   "poster": "https://image.tmdb.org/t/p/w500/66Utyft9WHPQJSU7f7MbEB72dkc.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "genres": [
-    "Sci-Fi & Fantasy",
     "Comedy",
     "Family"
    ]
@@ -773,40 +620,16 @@
    ]
   },
   {
-   "id": "tt0098900",
+   "id": "tt0491603",
    "type": "series",
-   "name": "Road to Avonlea",
-   "poster": "https://image.tmdb.org/t/p/w500/2392PwVEfsMOMgYD5q0KaRWbjhP.jpg",
+   "name": "H2O: Just Add Water",
+   "poster": "https://image.tmdb.org/t/p/w500/2z4IKatNXHSDIC2XJgedTS4dsEo.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1990",
+   "releaseInfo": "2006",
    "genres": [
     "Drama",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0052461",
-   "type": "series",
-   "name": "Dennis the Menace",
-   "poster": "https://image.tmdb.org/t/p/w500/1zpYhxqz9SUGMB3Q9HnyKTh31E4.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1959",
-   "genres": [
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0273855",
-   "type": "series",
-   "name": "My Wife and Kids",
-   "poster": "https://image.tmdb.org/t/p/w500/eyQsN8bU27fdIs2D66gFmcIo0dM.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "genres": [
-    "Comedy",
     "Family",
-    "Drama"
+    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -823,6 +646,81 @@
    ]
   },
   {
+   "id": "tt0077053",
+   "type": "series",
+   "name": "Mork & Mindy",
+   "poster": "https://image.tmdb.org/t/p/w500/6qZsNHd5Kafc9AMQyKR5W6RRqIf.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0329934",
+   "type": "series",
+   "name": "Sue Thomas: F.B.Eye",
+   "poster": "https://image.tmdb.org/t/p/w500/5tHDB8vSOk6WB0rFufFUILxBKZz.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Family",
+    "Drama",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt0052461",
+   "type": "series",
+   "name": "Dennis the Menace",
+   "poster": "https://image.tmdb.org/t/p/w500/1zpYhxqz9SUGMB3Q9HnyKTh31E4.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1959",
+   "genres": [
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt12299696",
+   "type": "series",
+   "name": "Tokyo Mew Mew New",
+   "poster": "https://image.tmdb.org/t/p/w500/mTMyfBtlFB8mYs5vxa5CoIP4m2i.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0098900",
+   "type": "series",
+   "name": "Road to Avonlea",
+   "poster": "https://image.tmdb.org/t/p/w500/2392PwVEfsMOMgYD5q0KaRWbjhP.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1990",
+   "genres": [
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0065333",
+   "type": "series",
+   "name": "The Partridge Family",
+   "poster": "https://image.tmdb.org/t/p/w500/9NMfghSXtPjOOIpbS7oQPQlkMS4.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1970",
+   "genres": [
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
    "id": "tt4834206",
    "type": "series",
    "name": "A Series of Unfortunate Events",
@@ -836,28 +734,29 @@
    ]
   },
   {
-   "id": "tt0429466",
+   "id": "tt0775405",
    "type": "series",
-   "name": "Who Do You Think You Are?",
-   "poster": "https://image.tmdb.org/t/p/w500/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
+   "name": "WWE Saturday Night's Main Event",
+   "poster": "https://image.tmdb.org/t/p/w500/fHC5OJt0lQEGqRYA9noy4u7xgVH.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2004",
+   "releaseInfo": "1985",
    "genres": [
-    "Documentary",
-    "Family"
+    "Drama",
+    "Family",
+    "Action & Adventure"
    ]
   },
   {
-   "id": "tt3718778",
+   "id": "tt0273855",
    "type": "series",
-   "name": "Over the Garden Wall",
-   "poster": "https://image.tmdb.org/t/p/w500/m3lU8n7WxzMecxKZcqhq5y5ESy.jpg",
+   "name": "My Wife and Kids",
+   "poster": "https://image.tmdb.org/t/p/w500/eyQsN8bU27fdIs2D66gFmcIo0dM.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2001",
    "genres": [
-    "Mystery",
-    "Sci-Fi & Fantasy",
-    "Animation"
+    "Comedy",
+    "Family",
+    "Drama"
    ]
   },
   {
@@ -874,16 +773,40 @@
    ]
   },
   {
-   "id": "tt8510382",
+   "id": "tt0088478",
    "type": "series",
-   "name": "High School Musical: The Musical: The Series",
-   "poster": "https://image.tmdb.org/t/p/w500/2KmbFkZD42I8Q7IZy4WxmZm9W6O.jpg",
+   "name": "Amazing Stories",
+   "poster": "https://image.tmdb.org/t/p/w500/66Utyft9WHPQJSU7f7MbEB72dkc.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2019",
+   "releaseInfo": "1985",
    "genres": [
-    "Family",
+    "Sci-Fi & Fantasy",
     "Comedy",
-    "Drama"
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0429466",
+   "type": "series",
+   "name": "Who Do You Think You Are?",
+   "poster": "https://image.tmdb.org/t/p/w500/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Documentary",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0319930",
+   "type": "series",
+   "name": "American Dreams",
+   "poster": "https://image.tmdb.org/t/p/w500/pr3WcVn1i7mKwae84MCOW0vpLYc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Drama",
+    "Family"
    ]
   },
   {
@@ -900,29 +823,16 @@
    ]
   },
   {
-   "id": "tt8456094",
+   "id": "tt8510382",
    "type": "series",
-   "name": "Scooby-Doo and Guess Who?",
-   "poster": "https://image.tmdb.org/t/p/w500/g7vQXsELihik4oHJwqhL6WuTJ3j.jpg",
+   "name": "High School Musical: The Musical: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/2KmbFkZD42I8Q7IZy4WxmZm9W6O.jpg",
    "posterShape": "poster",
    "releaseInfo": "2019",
    "genres": [
-    "Animation",
+    "Family",
     "Comedy",
-    "Mystery"
-   ]
-  },
-  {
-   "id": "tt5014882",
-   "type": "series",
-   "name": "The Durrells",
-   "poster": "https://image.tmdb.org/t/p/w500/sgZiuQ9PMeyHU7xMaIctwRu4SLa.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Family"
+    "Drama"
    ]
   },
   {
@@ -951,6 +861,19 @@
    ]
   },
   {
+   "id": "tt2392261",
+   "type": "series",
+   "name": "The Lizzie Bennet Diaries",
+   "poster": "https://image.tmdb.org/t/p/w500/zZ0Wm2oDgTKwZRbQaI5uoVInJfS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
    "id": "tt0996011",
    "type": "series",
    "name": "Una familia de diez",
@@ -961,43 +884,6 @@
     "Comedy",
     "Drama",
     "Kids"
-   ]
-  },
-  {
-   "id": "tt1286677",
-   "type": "series",
-   "name": "Forbidden Love",
-   "poster": "https://image.tmdb.org/t/p/w500/xHulNzEqtgkTuwrRorBRXdGzHML.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "genres": [
-    "Family",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt8305258",
-   "type": "series",
-   "name": "America Says",
-   "poster": "https://image.tmdb.org/t/p/w500/cNZTNrWxc02moLzn3NYZqowyJdU.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "genres": [
-    "Family",
-    "Reality"
-   ]
-  },
-  {
-   "id": "tt0077013",
-   "type": "series",
-   "name": "Future Boy Conan",
-   "poster": "https://image.tmdb.org/t/p/w500/tmlhwdTBA264iQF2Us5vWdKz1fE.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1978",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -1014,6 +900,188 @@
    ]
   },
   {
+   "id": "tt9860690",
+   "type": "series",
+   "name": "Gremlins: Secrets of the Mogwai",
+   "poster": "https://image.tmdb.org/t/p/w500/fkkBQsWgRX7OFxzV0jtCM88a0Xq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Comedy",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt0103369",
+   "type": "series",
+   "name": "Sailor Moon",
+   "poster": "https://image.tmdb.org/t/p/w500/m0e8QxAM0n3XK9GPvkxzRB0YL4k.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0056739",
+   "type": "series",
+   "name": "Astro Boy",
+   "poster": "https://image.tmdb.org/t/p/w500/imCrEQ7DXqM83SKgvk0l8atUaUO.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1963",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0115378",
+   "type": "series",
+   "name": "Superman: The Animated Series",
+   "poster": "https://image.tmdb.org/t/p/w500/p7FauEh0yeZtIPWnD3pBvG6j8sd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0108927",
+   "type": "series",
+   "name": "Sister, Sister",
+   "poster": "https://image.tmdb.org/t/p/w500/fzJHEbfgRM5uJaon5AVxwJxFMSF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1994",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt11645760",
+   "type": "series",
+   "name": "Digimon Adventure:",
+   "poster": "https://image.tmdb.org/t/p/w500/7Qspx2eFX0uBSQLLlAKnYrjZgse.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0247859",
+   "type": "series",
+   "name": "Little Angel Face",
+   "poster": "https://image.tmdb.org/t/p/w500/6cQ8B9WwAlTfY7bkXJrPEecnAxu.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "genres": [
+    "Soap",
+    "Drama",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0268084",
+   "type": "series",
+   "name": "Hyakujuu Sentai Gaoranger",
+   "poster": "https://image.tmdb.org/t/p/w500/yrErA1GiQcZikGG3c0bITFlCO6f.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2001",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0111919",
+   "type": "series",
+   "name": "Chouriki Sentai Ohranger",
+   "poster": "https://image.tmdb.org/t/p/w500/wlCawP2gcUln7BjbwIRAkuj3KpZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt13812966",
+   "type": "series",
+   "name": "Infinity Nado",
+   "poster": "https://image.tmdb.org/t/p/w500/nLLkclNfNdF80xGsLIHbN6SL8tB.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0155658",
+   "type": "series",
+   "name": "Denji Sentai Megaranger",
+   "poster": "https://image.tmdb.org/t/p/w500/bp0EXrrlefDI6hc79bD7I3IilY2.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt1636691",
+   "type": "series",
+   "name": "Generator Rex",
+   "poster": "https://image.tmdb.org/t/p/w500/3F93j1Yuu9wtPO06BlPSVbLdxaP.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt3481544",
+   "type": "series",
+   "name": "Breadwinners",
+   "poster": "https://image.tmdb.org/t/p/w500/eOWAf4jeNPQX2JLMdJ3T1ad1kqR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0190188",
+   "type": "series",
+   "name": "Kyuukyuu Sentai GoGoFive",
+   "poster": "https://image.tmdb.org/t/p/w500/wrGro2kNIQj1n5V7W8kRUOCrsCZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
    "id": "tt9628244",
    "type": "series",
    "name": "DC Super Hero Girls",
@@ -1027,16 +1095,68 @@
    ]
   },
   {
-   "id": "tt9860690",
+   "id": "tt0112221",
    "type": "series",
-   "name": "Gremlins: Secrets of the Mogwai",
-   "poster": "https://image.tmdb.org/t/p/w500/fkkBQsWgRX7OFxzV0jtCM88a0Xq.jpg",
+   "name": "Wedding Peach",
+   "poster": "https://image.tmdb.org/t/p/w500/e304jgLE7y3Z7CPsxJoJm2ZW40s.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "1995",
+   "genres": [
+    "Animation",
+    "Sci-Fi & Fantasy",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt6356032",
+   "type": "series",
+   "name": "Chi's Sweet Adventure",
+   "poster": "https://image.tmdb.org/t/p/w500/4YgPy8H4YFxSYDmxNrFKndU2MAS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "genres": [
+    "Animation",
+    "Kids",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0236910",
+   "type": "series",
+   "name": "Mirai Sentai Timeranger",
+   "poster": "https://image.tmdb.org/t/p/w500/kuWkpBzauTMcHXTOYykCPY92NMR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
    "genres": [
     "Sci-Fi & Fantasy",
-    "Comedy",
-    "Animation"
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0306298",
+   "type": "series",
+   "name": "Ninpuu Sentai Hurricaneger",
+   "poster": "https://image.tmdb.org/t/p/w500/AWddI4rGUkOTO9HjbrTPeLgKEI.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt6114326",
+   "type": "series",
+   "name": "Digimon Universe: App Monsters",
+   "poster": "https://image.tmdb.org/t/p/w500/9RnJyUVcB2ddzRE5iNhfY50b4Bh.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids"
    ]
   }
  ]
