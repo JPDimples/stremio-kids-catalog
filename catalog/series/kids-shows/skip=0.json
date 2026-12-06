@@ -26,24 +26,25 @@
    ]
   },
   {
+   "id": "tt1877889",
+   "type": "series",
+   "name": "Teenage Mutant Ninja Turtles",
+   "poster": "https://image.tmdb.org/t/p/w500/n0DN6kJf0kGeuNFUYLT6eZe5ERR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Action & Adventure"
+   ]
+  },
+  {
    "id": "tt3121722",
    "type": "series",
    "name": "PAW Patrol",
    "poster": "https://image.tmdb.org/t/p/w500/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
    "posterShape": "poster",
    "releaseInfo": "2013",
-   "genres": [
-    "Animation",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0426769",
-   "type": "series",
-   "name": "Peppa Pig",
-   "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
    "genres": [
     "Animation",
     "Kids"
@@ -63,6 +64,18 @@
    ]
   },
   {
+   "id": "tt0426769",
+   "type": "series",
+   "name": "Peppa Pig",
+   "poster": "https://image.tmdb.org/t/p/w500/iwKVo3HlsyVNXCzFEkd0xHz3kGi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Animation",
+    "Kids"
+   ]
+  },
+  {
    "id": "tt1871731",
    "type": "series",
    "name": "Ninjago: Masters of Spinjitzu",
@@ -72,6 +85,32 @@
    "genres": [
     "Animation",
     "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt26692417",
+   "type": "series",
+   "name": "Pok\u00e9mon Horizons",
+   "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt1751105",
+   "type": "series",
+   "name": "My Little Pony: Friendship Is Magic",
+   "poster": "https://image.tmdb.org/t/p/w500/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "genres": [
+    "Animation",
+    "Comedy",
     "Sci-Fi & Fantasy"
    ]
   },
@@ -102,6 +141,18 @@
    ]
   },
   {
+   "id": "tt3600266",
+   "type": "series",
+   "name": "Super Wings",
+   "poster": "https://image.tmdb.org/t/p/w500/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "genres": [
+    "Animation",
+    "Kids"
+   ]
+  },
+  {
    "id": "tt0235918",
    "type": "series",
    "name": "The Fairly OddParents",
@@ -115,41 +166,15 @@
    ]
   },
   {
-   "id": "tt1751105",
+   "id": "tt0052507",
    "type": "series",
-   "name": "My Little Pony: Friendship Is Magic",
-   "poster": "https://image.tmdb.org/t/p/w500/uvCchgn7uUUE2MJfhzg39M4RaZW.jpg",
+   "name": "The Bullwinkle Show",
+   "poster": "https://image.tmdb.org/t/p/w500/cAMWBJyYynFWxJNrIvVnHlN2e9P.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "1959",
    "genres": [
     "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt26692417",
-   "type": "series",
-   "name": "Pok\u00e9mon Horizons",
-   "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0198254",
-   "type": "series",
-   "name": "Tom & Jerry Kids Show",
-   "poster": "https://image.tmdb.org/t/p/w500/pApniCXhegDnhxQda7RcpG8gFP0.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
-   "genres": [
     "Kids",
-    "Animation",
     "Comedy"
    ]
   },
@@ -167,15 +192,15 @@
    ]
   },
   {
-   "id": "tt0052507",
+   "id": "tt0175058",
    "type": "series",
-   "name": "The Bullwinkle Show",
-   "poster": "https://image.tmdb.org/t/p/w500/cAMWBJyYynFWxJNrIvVnHlN2e9P.jpg",
+   "name": "The Powerpuff Girls",
+   "poster": "https://image.tmdb.org/t/p/w500/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1959",
+   "releaseInfo": "1998",
    "genres": [
+    "Action & Adventure",
     "Animation",
-    "Kids",
     "Comedy"
    ]
   },
@@ -192,29 +217,16 @@
    ]
   },
   {
-   "id": "tt7713450",
+   "id": "tt0449545",
    "type": "series",
-   "name": "Craig of the Creek",
-   "poster": "https://image.tmdb.org/t/p/w500/u4LaONJSBi0khRe2L8nqBk81dlc.jpg",
+   "name": "Curious George",
+   "poster": "https://image.tmdb.org/t/p/w500/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2018",
+   "releaseInfo": "2006",
    "genres": [
     "Animation",
-    "Action & Adventure",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt1877889",
-   "type": "series",
-   "name": "Teenage Mutant Ninja Turtles",
-   "poster": "https://image.tmdb.org/t/p/w500/n0DN6kJf0kGeuNFUYLT6eZe5ERR.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Action & Adventure"
+    "Family",
+    "Kids"
    ]
   },
   {
@@ -231,28 +243,42 @@
    ]
   },
   {
-   "id": "tt3600266",
+   "id": "tt0278866",
    "type": "series",
-   "name": "Super Wings",
-   "poster": "https://image.tmdb.org/t/p/w500/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+   "name": "Kim Possible",
+   "poster": "https://image.tmdb.org/t/p/w500/qsDNX8DPwWydDn9oUIhe1WcTuUH.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2002",
    "genres": [
     "Animation",
-    "Kids"
+    "Action & Adventure",
+    "Comedy"
    ]
   },
   {
-   "id": "tt0449545",
+   "id": "tt0198254",
    "type": "series",
-   "name": "Curious George",
-   "poster": "https://image.tmdb.org/t/p/w500/1FsihcjjTrzkmD9i8hRPzE6GhZf.jpg",
+   "name": "Tom & Jerry Kids Show",
+   "poster": "https://image.tmdb.org/t/p/w500/pApniCXhegDnhxQda7RcpG8gFP0.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2006",
+   "releaseInfo": "1990",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt7713450",
+   "type": "series",
+   "name": "Craig of the Creek",
+   "poster": "https://image.tmdb.org/t/p/w500/u4LaONJSBi0khRe2L8nqBk81dlc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
    "genres": [
     "Animation",
-    "Family",
-    "Kids"
+    "Action & Adventure",
+    "Comedy"
    ]
   },
   {
@@ -282,12 +308,25 @@
    ]
   },
   {
-   "id": "tt0175058",
+   "id": "tt0081933",
    "type": "series",
-   "name": "The Powerpuff Girls",
-   "poster": "https://image.tmdb.org/t/p/w500/468mmhMd21pY4Yx0S0woqeEcxtL.jpg",
+   "name": "The Smurfs",
+   "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1998",
+   "releaseInfo": "1981",
+   "genres": [
+    "Animation",
+    "Family",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0131613",
+   "type": "series",
+   "name": "Teenage Mutant Ninja Turtles",
+   "poster": "https://image.tmdb.org/t/p/w500/AaihPizftZo5YCqzEgHMwkceaEo.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
    "genres": [
     "Action & Adventure",
     "Animation",
@@ -295,15 +334,54 @@
    ]
   },
   {
-   "id": "tt0094469",
+   "id": "tt6348126",
    "type": "series",
-   "name": "Garfield and Friends",
-   "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
+   "name": "Beyblade Burst",
+   "poster": "https://image.tmdb.org/t/p/w500/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1988",
+   "releaseInfo": "2016",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt27502465",
+   "type": "series",
+   "name": "LEGO Ninjago: Dragons Rising",
+   "poster": "https://image.tmdb.org/t/p/w500/5q3tfPVAcL9AlFcb8HXsOdHEtJR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0118289",
+   "type": "series",
+   "name": "Cow and Chicken",
+   "poster": "https://image.tmdb.org/t/p/w500/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
    "genres": [
     "Animation",
     "Comedy",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt1114855",
+   "type": "series",
+   "name": "Bakugan Battle Brawlers",
+   "poster": "https://image.tmdb.org/t/p/w500/tYSZCSW6wbHoS9aEijTv4xHgGbZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
     "Kids"
    ]
   },
@@ -321,41 +399,15 @@
    ]
   },
   {
-   "id": "tt27502465",
+   "id": "tt0094469",
    "type": "series",
-   "name": "LEGO Ninjago: Dragons Rising",
-   "poster": "https://image.tmdb.org/t/p/w500/5q3tfPVAcL9AlFcb8HXsOdHEtJR.jpg",
+   "name": "Garfield and Friends",
+   "poster": "https://image.tmdb.org/t/p/w500/3HyTfZ9sSCoZPYrYHMffhRVm3Af.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2023",
+   "releaseInfo": "1988",
    "genres": [
     "Animation",
-    "Action & Adventure",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt6348126",
-   "type": "series",
-   "name": "Beyblade Burst",
-   "poster": "https://image.tmdb.org/t/p/w500/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt1128052",
-   "type": "series",
-   "name": "WordGirl",
-   "poster": "https://image.tmdb.org/t/p/w500/vDxyfOf1lHfETsol3uhrjf9tLfg.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
+    "Comedy",
     "Kids"
    ]
   },
@@ -373,6 +425,32 @@
    ]
   },
   {
+   "id": "tt0892700",
+   "type": "series",
+   "name": "The Penguins of Madagascar",
+   "poster": "https://image.tmdb.org/t/p/w500/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1833403",
+   "type": "series",
+   "name": "Jake and the Never Land Pirates",
+   "poster": "https://image.tmdb.org/t/p/w500/uet64gptwR7iDGc0laIRmYNtNH0.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Kids"
+   ]
+  },
+  {
    "id": "tt10862280",
    "type": "series",
    "name": "Spidey and His Amazing Friends",
@@ -386,55 +464,55 @@
    ]
   },
   {
-   "id": "tt0118289",
+   "id": "tt0760437",
    "type": "series",
-   "name": "Cow and Chicken",
-   "poster": "https://image.tmdb.org/t/p/w500/1vsIbN9FOsr97vIAGLYpRu7ZiSq.jpg",
+   "name": "Ben 10",
+   "poster": "https://image.tmdb.org/t/p/w500/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1997",
+   "releaseInfo": "2005",
    "genres": [
     "Animation",
-    "Comedy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0455295",
-   "type": "series",
-   "name": "Zatch Bell!",
-   "poster": "https://image.tmdb.org/t/p/w500/cBcHLTG8UgtKi1i1iN0XVcRAB78.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt1674928",
-   "type": "series",
-   "name": "Beyblade: Metal Fight Beyblade",
-   "poster": "https://image.tmdb.org/t/p/w500/AvzR1LroQFPs8mtvW761BZX92qx.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "genres": [
-    "Animation",
-    "Mystery",
+    "Sci-Fi & Fantasy",
     "Action & Adventure"
    ]
   },
   {
-   "id": "tt1114855",
+   "id": "tt0262153",
    "type": "series",
-   "name": "Bakugan Battle Brawlers",
-   "poster": "https://image.tmdb.org/t/p/w500/tYSZCSW6wbHoS9aEijTv4xHgGbZ.jpg",
+   "name": "Caillou",
+   "poster": "https://image.tmdb.org/t/p/w500/86fn0dy8u6vVa2KahZEkc31msm4.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1997",
+   "genres": [
+    "Animation",
+    "Family",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt1128052",
+   "type": "series",
+   "name": "WordGirl",
+   "poster": "https://image.tmdb.org/t/p/w500/vDxyfOf1lHfETsol3uhrjf9tLfg.jpg",
    "posterShape": "poster",
    "releaseInfo": "2007",
    "genres": [
-    "Action & Adventure",
     "Animation",
+    "Action & Adventure",
     "Kids"
+   ]
+  },
+  {
+   "id": "tt3604232",
+   "type": "series",
+   "name": "Transformers: Robots In Disguise",
+   "poster": "https://image.tmdb.org/t/p/w500/pbRpKAGbXnASnNFHCGFC4CwVPla.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Action & Adventure"
    ]
   },
   {
@@ -447,58 +525,6 @@
    "genres": [
     "Animation",
     "Comedy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0081933",
-   "type": "series",
-   "name": "The Smurfs",
-   "poster": "https://image.tmdb.org/t/p/w500/cezQyM5cO454vUdLiLOkv78K64D.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1981",
-   "genres": [
-    "Animation",
-    "Family",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0278866",
-   "type": "series",
-   "name": "Kim Possible",
-   "poster": "https://image.tmdb.org/t/p/w500/qsDNX8DPwWydDn9oUIhe1WcTuUH.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0131613",
-   "type": "series",
-   "name": "Teenage Mutant Ninja Turtles",
-   "poster": "https://image.tmdb.org/t/p/w500/AaihPizftZo5YCqzEgHMwkceaEo.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt1833403",
-   "type": "series",
-   "name": "Jake and the Never Land Pirates",
-   "poster": "https://image.tmdb.org/t/p/w500/uet64gptwR7iDGc0laIRmYNtNH0.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
     "Kids"
    ]
   },
@@ -516,16 +542,29 @@
    ]
   },
   {
-   "id": "tt4458594",
+   "id": "tt1674928",
    "type": "series",
-   "name": "Blaze and the Monster Machines",
-   "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
+   "name": "Beyblade: Metal Fight Beyblade",
+   "poster": "https://image.tmdb.org/t/p/w500/AvzR1LroQFPs8mtvW761BZX92qx.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2009",
    "genres": [
-    "Kids",
     "Animation",
-    "Family"
+    "Mystery",
+    "Action & Adventure"
+   ]
+  },
+  {
+   "id": "tt0455295",
+   "type": "series",
+   "name": "Zatch Bell!",
+   "poster": "https://image.tmdb.org/t/p/w500/cBcHLTG8UgtKi1i1iN0XVcRAB78.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
    ]
   },
   {
@@ -542,45 +581,6 @@
    ]
   },
   {
-   "id": "tt1415889",
-   "type": "series",
-   "name": "Good Luck Charlie",
-   "poster": "https://image.tmdb.org/t/p/w500/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0784896",
-   "type": "series",
-   "name": "Mickey Mouse Clubhouse",
-   "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0892700",
-   "type": "series",
-   "name": "The Penguins of Madagascar",
-   "poster": "https://image.tmdb.org/t/p/w500/1fRG81M83HgwupmndtgZQOBHh8o.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
    "id": "tt1710295",
    "type": "series",
    "name": "Doc McStuffins",
@@ -594,64 +594,51 @@
    ]
   },
   {
-   "id": "tt0262153",
+   "id": "tt4458594",
    "type": "series",
-   "name": "Caillou",
-   "poster": "https://image.tmdb.org/t/p/w500/86fn0dy8u6vVa2KahZEkc31msm4.jpg",
+   "name": "Blaze and the Monster Machines",
+   "poster": "https://image.tmdb.org/t/p/w500/5DzjYIdgoePjMlmS7RCyUYWhpIK.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1997",
+   "releaseInfo": "2014",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0318895",
+   "type": "series",
+   "name": "Hamtaro",
+   "poster": "https://image.tmdb.org/t/p/w500/heeMIthcPavUaNJJl0YPARva2ua.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
    "genres": [
     "Animation",
-    "Family",
+    "Action & Adventure",
     "Kids"
    ]
   },
   {
-   "id": "tt1710177",
+   "id": "tt0320808",
    "type": "series",
-   "name": "Octonauts",
-   "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
+   "name": "The Adventures of Jimmy Neutron: Boy Genius",
+   "poster": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2010",
-   "genres": [
-    "Animation",
-    "Kids",
-    "Action & Adventure"
-   ]
-  },
-  {
-   "id": "tt0169414",
-   "type": "series",
-   "name": "Arthur",
-   "poster": "https://image.tmdb.org/t/p/w500/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1996",
+   "releaseInfo": "2002",
    "genres": [
     "Animation",
     "Comedy",
-    "Kids"
+    "Sci-Fi & Fantasy"
    ]
   },
   {
-   "id": "tt0106064",
+   "id": "tt0784896",
    "type": "series",
-   "name": "Power Rangers",
-   "poster": "https://image.tmdb.org/t/p/w500/qx3SJlAp2RK656TusqKx1qEqVMW.jpg",
+   "name": "Mickey Mouse Clubhouse",
+   "poster": "https://image.tmdb.org/t/p/w500/gHtEhlAZHxMawOiPq7JoKwkmETQ.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1993",
-   "genres": [
-    "Action & Adventure",
-    "Sci-Fi & Fantasy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0367367",
-   "type": "series",
-   "name": "Max & Ruby",
-   "poster": "https://image.tmdb.org/t/p/w500/bIiWnjewlhINR1bv1sRfBiIEn9a.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
+   "releaseInfo": "2006",
    "genres": [
     "Kids",
     "Animation",
@@ -672,119 +659,28 @@
    ]
   },
   {
-   "id": "tt0112197",
+   "id": "tt0106064",
    "type": "series",
-   "name": "Timon and Pumbaa",
-   "poster": "https://image.tmdb.org/t/p/w500/sn9PTOwI6ktLHZcysCrP8cqOw1b.jpg",
+   "name": "Power Rangers",
+   "poster": "https://image.tmdb.org/t/p/w500/qx3SJlAp2RK656TusqKx1qEqVMW.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1995",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0454349",
-   "type": "series",
-   "name": "Johnny Test",
-   "poster": "https://image.tmdb.org/t/p/w500/cGceNrHpUl3utUzE502xSY8l9ST.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Action & Adventure"
-   ]
-  },
-  {
-   "id": "tt0086817",
-   "type": "series",
-   "name": "The Transformers",
-   "poster": "https://image.tmdb.org/t/p/w500/h0BLnOet7BtgrDpkU5KSSmiqQTg.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
-   "genres": [
-    "Animation",
-    "Kids",
-    "Action & Adventure"
-   ]
-  },
-  {
-   "id": "tt0092345",
-   "type": "series",
-   "name": "DuckTales",
-   "poster": "https://image.tmdb.org/t/p/w500/l39HDf6WYzV8VLY5EnCRC81DWOy.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1987",
-   "genres": [
-    "Animation",
-    "Mystery",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt1307224",
-   "type": "series",
-   "name": "Kid vs. Kat",
-   "poster": "https://image.tmdb.org/t/p/w500/gZoKC6Ltlia89f5Nrj4Or5duXPy.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
+   "releaseInfo": "1993",
    "genres": [
     "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0799922",
-   "type": "series",
-   "name": "Wizards of Waverly Place",
-   "poster": "https://image.tmdb.org/t/p/w500/spVI8Zns4Ep30zzxcoO7f7nwfck.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2007",
-   "genres": [
-    "Comedy",
     "Sci-Fi & Fantasy",
     "Kids"
    ]
   },
   {
-   "id": "tt0210418",
+   "id": "tt1470837",
    "type": "series",
-   "name": "Digimon: Digital Monsters",
-   "poster": "https://image.tmdb.org/t/p/w500/vFJAiBNUlzEVa54mXgHGumr1z1s.jpg",
+   "name": "The Garfield Show",
+   "poster": "https://image.tmdb.org/t/p/w500/jBAXfUHvVTBCsCwP1xNG6B3bZ0d.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1999",
+   "releaseInfo": "2009",
    "genres": [
     "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0318895",
-   "type": "series",
-   "name": "Hamtaro",
-   "poster": "https://image.tmdb.org/t/p/w500/heeMIthcPavUaNJJl0YPARva2ua.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0144701",
-   "type": "series",
-   "name": "Barney & Friends",
-   "poster": "https://image.tmdb.org/t/p/w500/ijt54PA1pZ2ae68ODBk3vfWSK0e.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "genres": [
     "Comedy",
-    "Family",
     "Kids"
    ]
   },
@@ -802,146 +698,55 @@
    ]
   },
   {
-   "id": "tt6148376",
+   "id": "tt1415889",
    "type": "series",
-   "name": "Ben 10",
-   "poster": "https://image.tmdb.org/t/p/w500/a4H0UR7aUkGZlT6Q9r9grBrjJWR.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0318913",
-   "type": "series",
-   "name": "Teenage Mutant Ninja Turtles",
-   "poster": "https://image.tmdb.org/t/p/w500/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0108684",
-   "type": "series",
-   "name": "Aaahh!!! Real Monsters",
-   "poster": "https://image.tmdb.org/t/p/w500/fnh1Mi108eNKayutKLSqesFgaRv.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1994",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt2136138",
-   "type": "series",
-   "name": "Sofia the First",
-   "poster": "https://image.tmdb.org/t/p/w500/eZHmUO1OQRpVkAOdj9VwYCCyQew.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "genres": [
-    "Family",
-    "Animation",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0309141",
-   "type": "series",
-   "name": "Cyberchase",
-   "poster": "https://image.tmdb.org/t/p/w500/rNBxZw1GqLkt8FB9TL9p9jSEBl8.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0280277",
-   "type": "series",
-   "name": "Mr. Bean: The Animated Series",
-   "poster": "https://image.tmdb.org/t/p/w500/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt4648640",
-   "type": "series",
-   "name": "Talking Tom and Friends",
-   "poster": "https://image.tmdb.org/t/p/w500/u6We7ht3z8bSIaUF8P7DEwopOPi.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt0320808",
-   "type": "series",
-   "name": "The Adventures of Jimmy Neutron: Boy Genius",
-   "poster": "https://image.tmdb.org/t/p/w500/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0421482",
-   "type": "series",
-   "name": "Winx Club",
-   "poster": "https://image.tmdb.org/t/p/w500/iAEh0rhHfq0oPdsZbsCSNPRBHXW.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt1660055",
-   "type": "series",
-   "name": "Scooby-Doo! Mystery Incorporated",
-   "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
+   "name": "Good Luck Charlie",
+   "poster": "https://image.tmdb.org/t/p/w500/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
    "posterShape": "poster",
    "releaseInfo": "2010",
    "genres": [
-    "Animation",
-    "Mystery",
-    "Family"
+    "Comedy",
+    "Family",
+    "Kids"
    ]
   },
   {
-   "id": "tt0247117",
+   "id": "tt0086817",
    "type": "series",
-   "name": "Moomin",
-   "poster": "https://image.tmdb.org/t/p/w500/oNwa7eEqZpnPaNGkFrvvd3mSKeJ.jpg",
+   "name": "The Transformers",
+   "poster": "https://image.tmdb.org/t/p/w500/h0BLnOet7BtgrDpkU5KSSmiqQTg.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1990",
+   "releaseInfo": "1984",
    "genres": [
     "Animation",
-    "Family",
-    "Kids"
+    "Kids",
+    "Action & Adventure"
+   ]
+  },
+  {
+   "id": "tt0367367",
+   "type": "series",
+   "name": "Max & Ruby",
+   "poster": "https://image.tmdb.org/t/p/w500/bIiWnjewlhINR1bv1sRfBiIEn9a.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0454349",
+   "type": "series",
+   "name": "Johnny Test",
+   "poster": "https://image.tmdb.org/t/p/w500/cGceNrHpUl3utUzE502xSY8l9ST.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action & Adventure"
    ]
   },
   {
@@ -958,16 +763,171 @@
    ]
   },
   {
-   "id": "tt0965404",
+   "id": "tt0280277",
    "type": "series",
-   "name": "Bubble Guppies",
-   "poster": "https://image.tmdb.org/t/p/w500/mxZOTFDGsvQ7YD2zxWrWVInqBxw.jpg",
+   "name": "Mr. Bean: The Animated Series",
+   "poster": "https://image.tmdb.org/t/p/w500/1V2PSez4pNZ9a4Bbomm7KZiQJ44.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2011",
+   "releaseInfo": "2002",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt13292830",
+   "type": "series",
+   "name": "Batwheels",
+   "poster": "https://image.tmdb.org/t/p/w500/nDNUuNNoFaZFNjSwWCG5XwaOf9f.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1710177",
+   "type": "series",
+   "name": "Octonauts",
+   "poster": "https://image.tmdb.org/t/p/w500/iYUhUSKWKpSBahaWLUQIPckAy8p.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
    "genres": [
     "Animation",
-    "Family",
+    "Kids",
+    "Action & Adventure"
+   ]
+  },
+  {
+   "id": "tt0112197",
+   "type": "series",
+   "name": "Timon and Pumbaa",
+   "poster": "https://image.tmdb.org/t/p/w500/sn9PTOwI6ktLHZcysCrP8cqOw1b.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "genres": [
+    "Animation",
+    "Comedy",
     "Kids"
+   ]
+  },
+  {
+   "id": "tt0122356",
+   "type": "series",
+   "name": "The Mysterious Cities of Gold",
+   "poster": "https://image.tmdb.org/t/p/w500/sGQCk60oV5OWK5JPr66jeTFhiDS.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Action & Adventure"
+   ]
+  },
+  {
+   "id": "tt1660055",
+   "type": "series",
+   "name": "Scooby-Doo! Mystery Incorporated",
+   "poster": "https://image.tmdb.org/t/p/w500/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0092345",
+   "type": "series",
+   "name": "DuckTales",
+   "poster": "https://image.tmdb.org/t/p/w500/l39HDf6WYzV8VLY5EnCRC81DWOy.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1987",
+   "genres": [
+    "Animation",
+    "Mystery",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0169414",
+   "type": "series",
+   "name": "Arthur",
+   "poster": "https://image.tmdb.org/t/p/w500/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1996",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0799922",
+   "type": "series",
+   "name": "Wizards of Waverly Place",
+   "poster": "https://image.tmdb.org/t/p/w500/spVI8Zns4Ep30zzxcoO7f7nwfck.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2007",
+   "genres": [
+    "Comedy",
+    "Sci-Fi & Fantasy",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt6148376",
+   "type": "series",
+   "name": "Ben 10",
+   "poster": "https://image.tmdb.org/t/p/w500/a4H0UR7aUkGZlT6Q9r9grBrjJWR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0262151",
+   "type": "series",
+   "name": "Bob the Builder",
+   "poster": "https://image.tmdb.org/t/p/w500/jfIAxRMSLuMjczB0ezl8L9Ukzfi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "genres": [
+    "Animation",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt2136138",
+   "type": "series",
+   "name": "Sofia the First",
+   "poster": "https://image.tmdb.org/t/p/w500/eZHmUO1OQRpVkAOdj9VwYCCyQew.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "genres": [
+    "Family",
+    "Animation",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0421482",
+   "type": "series",
+   "name": "Winx Club",
+   "poster": "https://image.tmdb.org/t/p/w500/iAEh0rhHfq0oPdsZbsCSNPRBHXW.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -983,29 +943,94 @@
    ]
   },
   {
-   "id": "tt0760437",
+   "id": "tt0451460",
    "type": "series",
-   "name": "Ben 10",
-   "poster": "https://image.tmdb.org/t/p/w500/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg",
+   "name": "Handy Manny",
+   "poster": "https://image.tmdb.org/t/p/w500/7CCeh3UHSLedhi0wqz3dQmByaA6.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2005",
+   "releaseInfo": "2006",
    "genres": [
     "Animation",
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
+    "Comedy",
+    "Kids"
    ]
   },
   {
-   "id": "tt0088528",
+   "id": "tt1725902",
    "type": "series",
-   "name": "Disney's Adventures of the Gummi Bears",
-   "poster": "https://image.tmdb.org/t/p/w500/6bVHyql7fIA6DA7BTKw9sw4tSIx.jpg",
+   "name": "Fish Hooks",
+   "poster": "https://image.tmdb.org/t/p/w500/sejbZwyIgotzTRH9BdYqMKgtgIp.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1985",
+   "releaseInfo": "2010",
    "genres": [
     "Animation",
+    "Comedy",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt1460205",
+   "type": "series",
+   "name": "Dinosaur Train",
+   "poster": "https://image.tmdb.org/t/p/w500/w2g5siiEMMzhZvdWl4rRk2gXLMC.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "genres": [
+    "Animation",
+    "Kids",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt0138967",
+   "type": "series",
+   "name": "Hercules",
+   "poster": "https://image.tmdb.org/t/p/w500/beKLNtsDRR6EmNCKp7KOTdztL4j.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "genres": [
+    "Comedy",
+    "Kids",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt0364774",
+   "type": "series",
+   "name": "Lilo & Stitch: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/hmNpwSKZzStqO4bfOFeYNTn2B7.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0144701",
+   "type": "series",
+   "name": "Barney & Friends",
+   "poster": "https://image.tmdb.org/t/p/w500/ijt54PA1pZ2ae68ODBk3vfWSK0e.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1992",
+   "genres": [
+    "Comedy",
     "Family",
     "Kids"
+   ]
+  },
+  {
+   "id": "tt0210418",
+   "type": "series",
+   "name": "Digimon: Digital Monsters",
+   "poster": "https://image.tmdb.org/t/p/w500/vFJAiBNUlzEVa54mXgHGumr1z1s.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1999",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
    ]
   },
   {
@@ -1035,184 +1060,16 @@
    ]
   },
   {
-   "id": "tt0364774",
+   "id": "tt0108684",
    "type": "series",
-   "name": "Lilo & Stitch: The Series",
-   "poster": "https://image.tmdb.org/t/p/w500/hmNpwSKZzStqO4bfOFeYNTn2B7.jpg",
+   "name": "Aaahh!!! Real Monsters",
+   "poster": "https://image.tmdb.org/t/p/w500/fnh1Mi108eNKayutKLSqesFgaRv.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2003",
+   "releaseInfo": "1994",
    "genres": [
     "Animation",
     "Comedy",
     "Family"
-   ]
-  },
-  {
-   "id": "tt13292830",
-   "type": "series",
-   "name": "Batwheels",
-   "poster": "https://image.tmdb.org/t/p/w500/nDNUuNNoFaZFNjSwWCG5XwaOf9f.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0283226",
-   "type": "series",
-   "name": "Totally Spies!",
-   "poster": "https://image.tmdb.org/t/p/w500/w4JZDCrWxDhO5wKUeTvVHSzaTDk.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Animation",
-    "Kids",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0262151",
-   "type": "series",
-   "name": "Bob the Builder",
-   "poster": "https://image.tmdb.org/t/p/w500/jfIAxRMSLuMjczB0ezl8L9Ukzfi.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1999",
-   "genres": [
-    "Animation",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt6337766",
-   "type": "series",
-   "name": "Muppet Babies",
-   "poster": "https://image.tmdb.org/t/p/w500/mKO39v4anUjh73s9NIIRp8HKlqm.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt3496230",
-   "type": "series",
-   "name": "Alvinnn!!! and The Chipmunks",
-   "poster": "https://image.tmdb.org/t/p/w500/9s8yTj7UzE45qMFr3BLHGDq7nwG.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt8041658",
-   "type": "series",
-   "name": "Marvel's Moon Girl and Devil Dinosaur",
-   "poster": "https://image.tmdb.org/t/p/w500/1oFkjiF9fT2asKWjRiJtlbhu3hn.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "genres": [
-    "Animation",
-    "Kids",
-    "Sci-Fi & Fantasy"
-   ]
-  },
-  {
-   "id": "tt0103584",
-   "type": "series",
-   "name": "X-Men",
-   "poster": "https://image.tmdb.org/t/p/w500/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1992",
-   "genres": [
-    "Kids",
-    "Sci-Fi & Fantasy",
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt0090506",
-   "type": "series",
-   "name": "The Real Ghostbusters",
-   "poster": "https://image.tmdb.org/t/p/w500/kLquadlhGPfpKHkVNRgrq0tzHkL.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0126170",
-   "type": "series",
-   "name": "Recess",
-   "poster": "https://image.tmdb.org/t/p/w500/nRKCxiZROeNaC5H80hVqSqWMYZr.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "genres": [
-    "Animation",
-    "Kids",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0144700",
-   "type": "series",
-   "name": "101 Dalmatians: The Series",
-   "poster": "https://image.tmdb.org/t/p/w500/3XnznfCQvfAKDUnuQLaXtkb36hL.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1997",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Action & Adventure"
-   ]
-  },
-  {
-   "id": "tt0138967",
-   "type": "series",
-   "name": "Hercules",
-   "poster": "https://image.tmdb.org/t/p/w500/beKLNtsDRR6EmNCKp7KOTdztL4j.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "genres": [
-    "Comedy",
-    "Kids",
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt0451460",
-   "type": "series",
-   "name": "Handy Manny",
-   "poster": "https://image.tmdb.org/t/p/w500/7CCeh3UHSLedhi0wqz3dQmByaA6.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2006",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Kids"
-   ]
-  },
-  {
-   "id": "tt1865769",
-   "type": "series",
-   "name": "Jessie",
-   "poster": "https://image.tmdb.org/t/p/w500/tspQe0FuiaUj0U1R1norNbiYTe4.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2011",
-   "genres": [
-    "Comedy",
-    "Kids",
-    "Drama"
    ]
   },
   {
@@ -1229,41 +1086,16 @@
    ]
   },
   {
-   "id": "tt0329829",
+   "id": "tt0965404",
    "type": "series",
-   "name": "Fireman Sam",
-   "poster": "https://image.tmdb.org/t/p/w500/sXsqaIOjemMuHxGu3XukIyVM7jN.jpg",
+   "name": "Bubble Guppies",
+   "poster": "https://image.tmdb.org/t/p/w500/mxZOTFDGsvQ7YD2zxWrWVInqBxw.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1987",
-   "genres": [
-    "Kids",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0454656",
-   "type": "series",
-   "name": "The Wiggles",
-   "poster": "https://image.tmdb.org/t/p/w500/e4O9IXM3ZmuDsrEICslrwqCl7MT.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1998",
-   "genres": [
-    "Kids",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0098763",
-   "type": "series",
-   "name": "Captain Planet and the Planeteers",
-   "poster": "https://image.tmdb.org/t/p/w500/dYHburcl1LKnUQrmB7BOUpOiHx.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1990",
+   "releaseInfo": "2011",
    "genres": [
     "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
+    "Family",
+    "Kids"
    ]
   },
   {
@@ -1280,14 +1112,183 @@
    ]
   },
   {
-   "id": "tt0103352",
+   "id": "tt0426371",
    "type": "series",
-   "name": "Are You Afraid of the Dark?",
-   "poster": "https://image.tmdb.org/t/p/w500/hcVvglRh3l38IRhhtawlT2nUDY8.jpg",
+   "name": "The Suite Life of Zack & Cody",
+   "poster": "https://image.tmdb.org/t/p/w500/wAYjFO8TPn7qVtD0nMykFyFQ9XL.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1992",
+   "releaseInfo": "2005",
    "genres": [
+    "Comedy",
+    "Family",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt3496230",
+   "type": "series",
+   "name": "Alvinnn!!! and The Chipmunks",
+   "poster": "https://image.tmdb.org/t/p/w500/9s8yTj7UzE45qMFr3BLHGDq7nwG.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2015",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt6688750",
+   "type": "series",
+   "name": "Puppy Dog Pals",
+   "poster": "https://image.tmdb.org/t/p/w500/Aa6Bo1lcuFxT3D1twy7DVX7pY03.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "genres": [
+    "Animation",
+    "Kids",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0090506",
+   "type": "series",
+   "name": "The Real Ghostbusters",
+   "poster": "https://image.tmdb.org/t/p/w500/kLquadlhGPfpKHkVNRgrq0tzHkL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0088528",
+   "type": "series",
+   "name": "Disney's Adventures of the Gummi Bears",
+   "poster": "https://image.tmdb.org/t/p/w500/6bVHyql7fIA6DA7BTKw9sw4tSIx.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1985",
+   "genres": [
+    "Animation",
+    "Family",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0318913",
+   "type": "series",
+   "name": "Teenage Mutant Ninja Turtles",
+   "poster": "https://image.tmdb.org/t/p/w500/sEb6sTxyGoguCX4fK1G0hyzyLcv.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt1884856",
+   "type": "series",
+   "name": "Masha and the Bear",
+   "poster": "https://image.tmdb.org/t/p/w500/wPkeRunw71Mm10xQYKAwGG0NLgt.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "genres": [
+    "Animation",
+    "Family",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt1307224",
+   "type": "series",
+   "name": "Kid vs. Kat",
+   "poster": "https://image.tmdb.org/t/p/w500/gZoKC6Ltlia89f5Nrj4Or5duXPy.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0111987",
+   "type": "series",
+   "name": "Goosebumps",
+   "poster": "https://image.tmdb.org/t/p/w500/km7uuxaU4mzp49Hpt5hxnLx7p6F.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1995",
+   "genres": [
+    "Sci-Fi & Fantasy",
     "Mystery",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt13303478",
+   "type": "series",
+   "name": "We Baby Bears",
+   "poster": "https://image.tmdb.org/t/p/w500/cXJ1m6f8KORhoIcrPSOYap56aAe.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0260602",
+   "type": "series",
+   "name": "Buzz Lightyear of Star Command",
+   "poster": "https://image.tmdb.org/t/p/w500/1RYFmB5LkdTGdEAK5YMIoRbXGQ2.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2000",
+   "genres": [
+    "Kids",
+    "Animation",
+    "Sci-Fi & Fantasy"
+   ]
+  },
+  {
+   "id": "tt3803820",
+   "type": "series",
+   "name": "PriPara",
+   "poster": "https://image.tmdb.org/t/p/w500/kLIVCmuCw1nMpULikGOmQml1lPQ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Kids"
+   ]
+  },
+  {
+   "id": "tt0283226",
+   "type": "series",
+   "name": "Totally Spies!",
+   "poster": "https://image.tmdb.org/t/p/w500/w4JZDCrWxDhO5wKUeTvVHSzaTDk.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Animation",
+    "Kids",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1865769",
+   "type": "series",
+   "name": "Jessie",
+   "poster": "https://image.tmdb.org/t/p/w500/tspQe0FuiaUj0U1R1norNbiYTe4.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2011",
+   "genres": [
+    "Comedy",
     "Kids",
     "Drama"
    ]

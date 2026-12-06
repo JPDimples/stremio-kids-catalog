@@ -1,29 +1,16 @@
 {
  "metas": [
   {
-   "id": "tt14413964",
+   "id": "tt16995302",
    "type": "movie",
-   "name": "Steps",
-   "poster": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+   "name": "The Man with the Bag",
+   "poster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
-    "Animation",
     "Family",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt38077943",
-   "type": "movie",
-   "name": "Hexed",
-   "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Family"
+    "Comedy",
+    "Action"
    ]
   },
   {
@@ -39,10 +26,23 @@
    ]
   },
   {
-   "id": "tt29355505",
+   "id": "tt38077943",
    "type": "movie",
-   "name": "Toy Story 5",
-   "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+   "name": "Hexed",
+   "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt14413964",
+   "type": "movie",
+   "name": "Steps",
+   "poster": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
@@ -52,42 +52,15 @@
    ]
   },
   {
-   "id": "tt0327597",
+   "id": "tt0241527",
    "type": "movie",
-   "name": "Coraline",
-   "poster": "https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg",
+   "name": "Harry Potter and the Philosopher's Stone",
+   "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "2001",
    "genres": [
-    "Animation",
-    "Family",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt36583977",
-   "type": "movie",
-   "name": "Forgotten Island",
-   "poster": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt1756855",
-   "type": "movie",
-   "name": "Coyote vs. Acme",
-   "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
     "Adventure",
-    "Family"
+    "Fantasy"
    ]
   },
   {
@@ -104,44 +77,6 @@
    ]
   },
   {
-   "id": "tt0241527",
-   "type": "movie",
-   "name": "Harry Potter and the Philosopher's Stone",
-   "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2001",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt18259538",
-   "type": "movie",
-   "name": "Avatar Aang: The Last Airbender",
-   "poster": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt32890033",
-   "type": "movie",
-   "name": "Minions & Monsters",
-   "poster": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
    "id": "tt0104431",
    "type": "movie",
    "name": "Home Alone 2: Lost in New York",
@@ -155,15 +90,28 @@
    ]
   },
   {
-   "id": "tt27419466",
+   "id": "tt29355505",
    "type": "movie",
-   "name": "Moana",
-   "poster": "https://image.tmdb.org/t/p/w500/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
+   "name": "Toy Story 5",
+   "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
+    "Animation",
     "Family",
-    "Fantasy",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt26443597",
+   "type": "movie",
+   "name": "Zootopia 2",
+   "poster": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "genres": [
+    "Adventure",
+    "Animation",
     "Comedy"
    ]
   },
@@ -181,67 +129,28 @@
    ]
   },
   {
-   "id": "tt2380307",
+   "id": "tt0145487",
    "type": "movie",
-   "name": "Coco",
-   "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "genres": [
-    "Family",
-    "Animation",
-    "Music"
-   ]
-  },
-  {
-   "id": "tt26443597",
-   "type": "movie",
-   "name": "Zootopia 2",
-   "poster": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2025",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0295297",
-   "type": "movie",
-   "name": "Harry Potter and the Chamber of Secrets",
-   "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+   "name": "Spider-Man",
+   "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
    "posterShape": "poster",
    "releaseInfo": "2002",
    "genres": [
-    "Adventure",
-    "Fantasy"
+    "Action",
+    "Science Fiction"
    ]
   },
   {
-   "id": "tt28650488",
+   "id": "tt1756855",
    "type": "movie",
-   "name": "The Super Mario Galaxy Movie",
-   "poster": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+   "name": "Coyote vs. Acme",
+   "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
-    "Family",
     "Comedy",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt0347149",
-   "type": "movie",
-   "name": "Howl's Moving Castle",
-   "poster": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "genres": [
-    "Fantasy",
-    "Animation",
-    "Adventure"
+    "Adventure",
+    "Family"
    ]
   },
   {
@@ -258,53 +167,16 @@
    ]
   },
   {
-   "id": "tt0145487",
+   "id": "tt18259538",
    "type": "movie",
-   "name": "Spider-Man",
-   "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+   "name": "Avatar Aang: The Last Airbender",
+   "poster": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Action",
-    "Science Fiction"
-   ]
-  },
-  {
-   "id": "tt0304141",
-   "type": "movie",
-   "name": "Harry Potter and the Prisoner of Azkaban",
-   "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt5311514",
-   "type": "movie",
-   "name": "Your Name.",
-   "poster": "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2016",
+   "releaseInfo": "2026",
    "genres": [
     "Animation",
-    "Romance",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0088763",
-   "type": "movie",
-   "name": "Back to the Future",
-   "poster": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1985",
-   "genres": [
     "Adventure",
-    "Comedy",
-    "Science Fiction"
+    "Fantasy"
    ]
   },
   {
@@ -314,6 +186,19 @@
    "poster": "https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
    "posterShape": "poster",
    "releaseInfo": "2023",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt4633694",
+   "type": "movie",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
    "genres": [
     "Animation",
     "Action",
@@ -334,16 +219,80 @@
    ]
   },
   {
-   "id": "tt0126029",
+   "id": "tt28650488",
    "type": "movie",
-   "name": "Shrek",
-   "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+   "name": "The Super Mario Galaxy Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2001",
+   "releaseInfo": "2026",
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt32890033",
+   "type": "movie",
+   "name": "Minions & Monsters",
+   "poster": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt5311514",
+   "type": "movie",
+   "name": "Your Name.",
+   "poster": "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
    "genres": [
     "Animation",
-    "Comedy",
+    "Romance",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0304141",
+   "type": "movie",
+   "name": "Harry Potter and the Prisoner of Azkaban",
+   "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Adventure",
     "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0347149",
+   "type": "movie",
+   "name": "Howl's Moving Castle",
+   "poster": "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt22022452",
+   "type": "movie",
+   "name": "Inside Out 2",
+   "poster": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
    ]
   },
   {
@@ -360,68 +309,28 @@
    ]
   },
   {
-   "id": "tt26443616",
+   "id": "tt0088763",
    "type": "movie",
-   "name": "Hoppers",
-   "poster": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+   "name": "Back to the Future",
+   "poster": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt4633694",
-   "type": "movie",
-   "name": "Spider-Man: Into the Spider-Verse",
-   "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2018",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt29552248",
-   "type": "movie",
-   "name": "Swapped",
-   "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
+   "releaseInfo": "1985",
    "genres": [
     "Adventure",
-    "Animation",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0363771",
-   "type": "movie",
-   "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-   "poster": "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt6718170",
-   "type": "movie",
-   "name": "The Super Mario Bros. Movie",
-   "poster": "https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2023",
-   "genres": [
-    "Family",
     "Comedy",
-    "Adventure"
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0295297",
+   "type": "movie",
+   "name": "Harry Potter and the Chamber of Secrets",
+   "poster": "https://image.tmdb.org/t/p/w500/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Adventure",
+    "Fantasy"
    ]
   },
   {
@@ -438,41 +347,16 @@
    ]
   },
   {
-   "id": "tt14205554",
+   "id": "tt0126029",
    "type": "movie",
-   "name": "KPop Demon Hunters",
-   "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+   "name": "Shrek",
+   "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2025",
-   "genres": [
-    "Fantasy",
-    "Music",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0417741",
-   "type": "movie",
-   "name": "Harry Potter and the Half-Blood Prince",
-   "poster": "https://image.tmdb.org/t/p/w500/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "genres": [
-    "Adventure",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt0910970",
-   "type": "movie",
-   "name": "WALL\u00b7E",
-   "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2008",
+   "releaseInfo": "2001",
    "genres": [
     "Animation",
-    "Family",
-    "Science Fiction"
+    "Comedy",
+    "Fantasy"
    ]
   },
   {
@@ -502,79 +386,42 @@
    ]
   },
   {
-   "id": "tt0083866",
+   "id": "tt6718170",
    "type": "movie",
-   "name": "E.T. the Extra-Terrestrial",
-   "poster": "https://image.tmdb.org/t/p/w500/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+   "name": "The Super Mario Bros. Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1982",
+   "releaseInfo": "2023",
    "genres": [
-    "Adventure",
-    "Science Fiction",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0075148",
-   "type": "movie",
-   "name": "Rocky",
-   "poster": "https://image.tmdb.org/t/p/w500/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1976",
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0096283",
-   "type": "movie",
-   "name": "My Neighbor Totoro",
-   "poster": "https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1988",
-   "genres": [
-    "Fantasy",
-    "Animation",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt22022452",
-   "type": "movie",
-   "name": "Inside Out 2",
-   "poster": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0047396",
-   "type": "movie",
-   "name": "Rear Window",
-   "poster": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1954",
-   "genres": [
-    "Thriller",
-    "Mystery",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt8097030",
-   "type": "movie",
-   "name": "Turning Red",
-   "poster": "https://image.tmdb.org/t/p/w500/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "genres": [
-    "Animation",
     "Family",
+    "Comedy",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt26443616",
+   "type": "movie",
+   "name": "Hoppers",
+   "poster": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Animation",
+    "Adventure",
     "Comedy"
+   ]
+  },
+  {
+   "id": "tt2380307",
+   "type": "movie",
+   "name": "Coco",
+   "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "genres": [
+    "Family",
+    "Animation",
+    "Music"
    ]
   },
   {
@@ -591,154 +438,42 @@
    ]
   },
   {
-   "id": "tt0120382",
+   "id": "tt0910970",
    "type": "movie",
-   "name": "The Truman Show",
-   "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+   "name": "WALL\u00b7E",
+   "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
    "posterShape": "poster",
-   "releaseInfo": "1998",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt0097165",
-   "type": "movie",
-   "name": "Dead Poets Society",
-   "poster": "https://image.tmdb.org/t/p/w500/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1989",
-   "genres": [
-    "Drama"
-   ]
-  },
-  {
-   "id": "tt1049413",
-   "type": "movie",
-   "name": "Up",
-   "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
+   "releaseInfo": "2008",
    "genres": [
     "Animation",
+    "Family",
+    "Science Fiction"
+   ]
+  },
+  {
+   "id": "tt0319343",
+   "type": "movie",
+   "name": "Elf",
+   "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2003",
+   "genres": [
     "Comedy",
-    "Family"
+    "Family",
+    "Fantasy"
    ]
   },
   {
-   "id": "tt0892769",
+   "id": "tt27419466",
    "type": "movie",
-   "name": "How to Train Your Dragon",
-   "poster": "https://image.tmdb.org/t/p/w500/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2010",
-   "genres": [
-    "Fantasy",
-    "Adventure",
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt0107688",
-   "type": "movie",
-   "name": "The Nightmare Before Christmas",
-   "poster": "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "genres": [
-    "Fantasy",
-    "Animation",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt29356163",
-   "type": "movie",
-   "name": "PAW Patrol: The Dino Movie",
-   "poster": "https://image.tmdb.org/t/p/w500/cxXSF4aY5N2cOGwaga5OnpPFHzk.jpg",
+   "name": "Moana",
+   "poster": "https://image.tmdb.org/t/p/w500/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
    "posterShape": "poster",
    "releaseInfo": "2026",
    "genres": [
-    "Animation",
-    "Adventure",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt4520988",
-   "type": "movie",
-   "name": "Frozen II",
-   "poster": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "genres": [
     "Family",
-    "Animation",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt0268380",
-   "type": "movie",
-   "name": "Ice Age",
-   "poster": "https://image.tmdb.org/t/p/w500/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2002",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt1772341",
-   "type": "movie",
-   "name": "Wreck-It Ralph",
-   "poster": "https://image.tmdb.org/t/p/w500/zWoIgZ7mgmPkaZjG0102BSKFIqQ.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2012",
-   "genres": [
-    "Family",
-    "Animation",
+    "Fantasy",
     "Comedy"
-   ]
-  },
-  {
-   "id": "tt1964418",
-   "type": "movie",
-   "name": "Tomorrowland",
-   "poster": "https://image.tmdb.org/t/p/w500/kziYpr5Nfw60P0My8aj1sgCEqed.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2015",
-   "genres": [
-    "Adventure",
-    "Family",
-    "Mystery"
-   ]
-  },
-  {
-   "id": "tt13609648",
-   "type": "movie",
-   "name": "Sense and Sensibility",
-   "poster": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt3281548",
-   "type": "movie",
-   "name": "Little Women",
-   "poster": "https://image.tmdb.org/t/p/w500/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "genres": [
-    "Drama",
-    "Romance"
    ]
   },
   {
@@ -755,49 +490,60 @@
    ]
   },
   {
-   "id": "tt1646971",
+   "id": "tt0417741",
    "type": "movie",
-   "name": "How to Train Your Dragon 2",
-   "poster": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+   "name": "Harry Potter and the Half-Blood Prince",
+   "poster": "https://image.tmdb.org/t/p/w500/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2014",
+   "releaseInfo": "2009",
    "genres": [
-    "Fantasy",
-    "Action",
-    "Adventure"
+    "Adventure",
+    "Fantasy"
    ]
   },
   {
-   "id": "tt3566834",
+   "id": "tt0414387",
    "type": "movie",
-   "name": "A Minecraft Movie",
-   "poster": "https://image.tmdb.org/t/p/w500/yFHHfHcUgGAxziP1C3lLt0q2T4s.jpg",
+   "name": "Pride & Prejudice",
+   "poster": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2025",
+   "releaseInfo": "2005",
    "genres": [
-    "Family",
-    "Fantasy",
-    "Comedy"
+    "Drama",
+    "Romance"
    ]
   },
   {
-   "id": "tt3470600",
+   "id": "tt0892769",
    "type": "movie",
-   "name": "Sing",
-   "poster": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+   "name": "How to Train Your Dragon",
+   "poster": "https://image.tmdb.org/t/p/w500/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2016",
+   "releaseInfo": "2010",
    "genres": [
+    "Fantasy",
+    "Adventure",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt29552248",
+   "type": "movie",
+   "name": "Swapped",
+   "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Adventure",
     "Animation",
-    "Comedy",
     "Family"
    ]
   },
   {
-   "id": "tt1080016",
+   "id": "tt1049413",
    "type": "movie",
-   "name": "Ice Age: Dawn of the Dinosaurs",
-   "poster": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+   "name": "Up",
+   "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
    "posterShape": "poster",
    "releaseInfo": "2009",
    "genres": [
@@ -807,68 +553,29 @@
    ]
   },
   {
-   "id": "tt0398286",
+   "id": "tt0327597",
    "type": "movie",
-   "name": "Tangled",
-   "poster": "https://image.tmdb.org/t/p/w500/ym7Kst6a4uodryxqbGOxmewF235.jpg",
+   "name": "Coraline",
+   "poster": "https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2009",
    "genres": [
     "Animation",
     "Family",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt3915174",
-   "type": "movie",
-   "name": "Puss in Boots: The Last Wish",
-   "poster": "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2022",
-   "genres": [
-    "Animation",
-    "Adventure",
     "Fantasy"
    ]
   },
   {
-   "id": "tt1323594",
+   "id": "tt36583977",
    "type": "movie",
-   "name": "Despicable Me",
-   "poster": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+   "name": "Forgotten Island",
+   "poster": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2010",
+   "releaseInfo": "2026",
    "genres": [
     "Animation",
-    "Comedy",
-    "Crime"
-   ]
-  },
-  {
-   "id": "tt18259086",
-   "type": "movie",
-   "name": "Sonic the Hedgehog 3",
-   "poster": "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "genres": [
-    "Action",
-    "Science Fiction",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt13622970",
-   "type": "movie",
-   "name": "Moana 2",
-   "poster": "https://image.tmdb.org/t/p/w500/aLVkiINlIeCkcZIzb7XHzPYgO6L.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "genres": [
-    "Adventure",
-    "Animation",
-    "Comedy"
+    "Fantasy",
+    "Adventure"
    ]
   },
   {
@@ -885,16 +592,385 @@
    ]
   },
   {
-   "id": "tt26743210",
+   "id": "tt0075148",
    "type": "movie",
-   "name": "How to Train Your Dragon",
-   "poster": "https://image.tmdb.org/t/p/w500/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
+   "name": "Rocky",
+   "poster": "https://image.tmdb.org/t/p/w500/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1976",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt0363771",
+   "type": "movie",
+   "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+   "poster": "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt32565993",
+   "type": "movie",
+   "name": "The Sheep Detectives",
+   "poster": "https://image.tmdb.org/t/p/w500/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Comedy",
+    "Mystery",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt14205554",
+   "type": "movie",
+   "name": "KPop Demon Hunters",
+   "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
    "posterShape": "poster",
    "releaseInfo": "2025",
    "genres": [
     "Fantasy",
+    "Music",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0096283",
+   "type": "movie",
+   "name": "My Neighbor Totoro",
+   "poster": "https://image.tmdb.org/t/p/w500/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1988",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0120382",
+   "type": "movie",
+   "name": "The Truman Show",
+   "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1998",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt3470600",
+   "type": "movie",
+   "name": "Sing",
+   "poster": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0367594",
+   "type": "movie",
+   "name": "Charlie and the Chocolate Factory",
+   "poster": "https://image.tmdb.org/t/p/w500/iKP6wg3c6COUe8gYutoGG7qcPnO.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt13609648",
+   "type": "movie",
+   "name": "Sense and Sensibility",
+   "poster": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt4520988",
+   "type": "movie",
+   "name": "Frozen II",
+   "poster": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "genres": [
     "Family",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt2771200",
+   "type": "movie",
+   "name": "Beauty and the Beast",
+   "poster": "https://image.tmdb.org/t/p/w500/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2017",
+   "genres": [
+    "Family",
+    "Fantasy",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0107688",
+   "type": "movie",
+   "name": "The Nightmare Before Christmas",
+   "poster": "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1993",
+   "genres": [
+    "Fantasy",
+    "Animation",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0038650",
+   "type": "movie",
+   "name": "It's a Wonderful Life",
+   "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1946",
+   "genres": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0082971",
+   "type": "movie",
+   "name": "Raiders of the Lost Ark",
+   "poster": "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1981",
+   "genres": [
+    "Adventure",
     "Action"
+   ]
+  },
+  {
+   "id": "tt1772341",
+   "type": "movie",
+   "name": "Wreck-It Ralph",
+   "poster": "https://image.tmdb.org/t/p/w500/zWoIgZ7mgmPkaZjG0102BSKFIqQ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Family",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0097165",
+   "type": "movie",
+   "name": "Dead Poets Society",
+   "poster": "https://image.tmdb.org/t/p/w500/erzbMlcNHOdx24AXOcn2ZKA7R1q.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1989",
+   "genres": [
+    "Drama"
+   ]
+  },
+  {
+   "id": "tt2576852",
+   "type": "movie",
+   "name": "The Tale of The Princess Kaguya",
+   "poster": "https://image.tmdb.org/t/p/w500/cQidJuA546OSSXKWXoiCeINDxuj.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2013",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt6166392",
+   "type": "movie",
+   "name": "Wonka",
+   "poster": "https://image.tmdb.org/t/p/w500/qhb1qOilapbapxWQn9jtRCMwXJF.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2023",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt1646971",
+   "type": "movie",
+   "name": "How to Train Your Dragon 2",
+   "poster": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "genres": [
+    "Fantasy",
+    "Action",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0398286",
+   "type": "movie",
+   "name": "Tangled",
+   "poster": "https://image.tmdb.org/t/p/w500/ym7Kst6a4uodryxqbGOxmewF235.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt1323594",
+   "type": "movie",
+   "name": "Despicable Me",
+   "poster": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Crime"
+   ]
+  },
+  {
+   "id": "tt3281548",
+   "type": "movie",
+   "name": "Little Women",
+   "poster": "https://image.tmdb.org/t/p/w500/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "genres": [
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt0317705",
+   "type": "movie",
+   "name": "The Incredibles",
+   "poster": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Animation"
+   ]
+  },
+  {
+   "id": "tt0268380",
+   "type": "movie",
+   "name": "Ice Age",
+   "poster": "https://image.tmdb.org/t/p/w500/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2002",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0092099",
+   "type": "movie",
+   "name": "Top Gun",
+   "poster": "https://image.tmdb.org/t/p/w500/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1986",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ]
+  },
+  {
+   "id": "tt3915174",
+   "type": "movie",
+   "name": "Puss in Boots: The Last Wish",
+   "poster": "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ]
+  },
+  {
+   "id": "tt0073195",
+   "type": "movie",
+   "name": "Jaws",
+   "poster": "https://image.tmdb.org/t/p/w500/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1975",
+   "genres": [
+    "Horror",
+    "Thriller",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt2953050",
+   "type": "movie",
+   "name": "Encanto",
+   "poster": "https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2021",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0441773",
+   "type": "movie",
+   "name": "Kung Fu Panda",
+   "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2008",
+   "genres": [
+    "Action",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt3566834",
+   "type": "movie",
+   "name": "A Minecraft Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/yFHHfHcUgGAxziP1C3lLt0q2T4s.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "genres": [
+    "Family",
+    "Fantasy",
+    "Comedy"
    ]
   },
   {
@@ -911,27 +987,235 @@
    ]
   },
   {
-   "id": "tt1661199",
+   "id": "tt6105098",
    "type": "movie",
-   "name": "Cinderella",
-   "poster": "https://image.tmdb.org/t/p/w500/j91LJmcWo16CArFOoapsz84bwxb.jpg",
+   "name": "The Lion King",
+   "poster": "https://image.tmdb.org/t/p/w500/dzBtMocZuJbjLOXvrl4zGYigDzh.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2015",
+   "releaseInfo": "2019",
    "genres": [
-    "Romance",
+    "Adventure",
+    "Drama",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt1490017",
+   "type": "movie",
+   "name": "The Lego Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/lbctonEnewCYZ4FYoTZhs8cidAl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "genres": [
+    "Animation",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0083866",
+   "type": "movie",
+   "name": "E.T. the Extra-Terrestrial",
+   "poster": "https://image.tmdb.org/t/p/w500/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1982",
+   "genres": [
+    "Adventure",
+    "Science Fiction",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt18259086",
+   "type": "movie",
+   "name": "Sonic the Hedgehog 3",
+   "poster": "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "genres": [
+    "Action",
+    "Science Fiction",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt4729430",
+   "type": "movie",
+   "name": "Klaus",
+   "poster": "https://image.tmdb.org/t/p/w500/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2019",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1080016",
+   "type": "movie",
+   "name": "Ice Age: Dawn of the Dinosaurs",
+   "poster": "https://image.tmdb.org/t/p/w500/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2009",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt8097030",
+   "type": "movie",
+   "name": "Turning Red",
+   "poster": "https://image.tmdb.org/t/p/w500/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2022",
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt7510222",
+   "type": "movie",
+   "name": "Despicable Me 4",
+   "poster": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt26743210",
+   "type": "movie",
+   "name": "How to Train Your Dragon",
+   "poster": "https://image.tmdb.org/t/p/w500/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "genres": [
+    "Fantasy",
+    "Family",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt0298148",
+   "type": "movie",
+   "name": "Shrek 2",
+   "poster": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2004",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ]
+  },
+  {
+   "id": "tt0055928",
+   "type": "movie",
+   "name": "Dr. No",
+   "poster": "https://image.tmdb.org/t/p/w500/9zCOLJmLNst0sCPZlkW1IRoH65E.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1962",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Thriller"
+   ]
+  },
+  {
+   "id": "tt0351283",
+   "type": "movie",
+   "name": "Madagascar",
+   "poster": "https://image.tmdb.org/t/p/w500/zMpJY5CJKUufG9OTw0In4eAFqPX.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2005",
+   "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0032138",
+   "type": "movie",
+   "name": "The Wizard of Oz",
+   "poster": "https://image.tmdb.org/t/p/w500/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1939",
+   "genres": [
+    "Adventure",
     "Fantasy",
     "Family"
    ]
   },
   {
-   "id": "tt0367594",
+   "id": "tt13622970",
    "type": "movie",
-   "name": "Charlie and the Chocolate Factory",
-   "poster": "https://image.tmdb.org/t/p/w500/iKP6wg3c6COUe8gYutoGG7qcPnO.jpg",
+   "name": "Moana 2",
+   "poster": "https://image.tmdb.org/t/p/w500/aLVkiINlIeCkcZIzb7XHzPYgO6L.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2005",
+   "releaseInfo": "2024",
    "genres": [
     "Adventure",
+    "Animation",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt1587310",
+   "type": "movie",
+   "name": "Maleficent",
+   "poster": "https://image.tmdb.org/t/p/w500/ik8PugpL41s137RAWEGTAWu0dPo.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "genres": [
+    "Fantasy",
+    "Adventure",
+    "Action"
+   ]
+  },
+  {
+   "id": "tt1911658",
+   "type": "movie",
+   "name": "Penguins of Madagascar",
+   "poster": "https://image.tmdb.org/t/p/w500/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2014",
+   "genres": [
+    "Family",
+    "Animation",
+    "Adventure"
+   ]
+  },
+  {
+   "id": "tt0087363",
+   "type": "movie",
+   "name": "Gremlins",
+   "poster": "https://image.tmdb.org/t/p/w500/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "1984",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Comedy"
+   ]
+  },
+  {
+   "id": "tt0837562",
+   "type": "movie",
+   "name": "Hotel Transylvania",
+   "poster": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "genres": [
+    "Animation",
     "Comedy",
     "Family"
    ]
@@ -950,170 +1234,16 @@
    ]
   },
   {
-   "id": "tt0441773",
+   "id": "tt1667889",
    "type": "movie",
-   "name": "Kung Fu Panda",
-   "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+   "name": "Ice Age: Continental Drift",
+   "poster": "https://image.tmdb.org/t/p/w500/dfp1BZF7FxbBUyzHvMOI9t8NWDD.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2008",
+   "releaseInfo": "2012",
    "genres": [
-    "Action",
     "Animation",
-    "Comedy"
-   ]
-  },
-  {
-   "id": "tt0082971",
-   "type": "movie",
-   "name": "Raiders of the Lost Ark",
-   "poster": "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1981",
-   "genres": [
-    "Adventure",
-    "Action"
-   ]
-  },
-  {
-   "id": "tt1231580",
-   "type": "movie",
-   "name": "Alvin and the Chipmunks: The Squeakquel",
-   "poster": "https://image.tmdb.org/t/p/w500/A2tgUeWadVJs1g6zOCZgKRs8uWC.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2009",
-   "genres": [
     "Comedy",
-    "Family",
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt0317705",
-   "type": "movie",
-   "name": "The Incredibles",
-   "poster": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt2771200",
-   "type": "movie",
-   "name": "Beauty and the Beast",
-   "poster": "https://image.tmdb.org/t/p/w500/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2017",
-   "genres": [
-    "Family",
-    "Fantasy",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt1587310",
-   "type": "movie",
-   "name": "Maleficent",
-   "poster": "https://image.tmdb.org/t/p/w500/ik8PugpL41s137RAWEGTAWu0dPo.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2014",
-   "genres": [
-    "Fantasy",
-    "Adventure",
-    "Action"
-   ]
-  },
-  {
-   "id": "tt5109280",
-   "type": "movie",
-   "name": "Raya and the Last Dragon",
-   "poster": "https://image.tmdb.org/t/p/w500/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "genres": [
-    "Animation",
-    "Action",
     "Adventure"
-   ]
-  },
-  {
-   "id": "tt0414387",
-   "type": "movie",
-   "name": "Pride & Prejudice",
-   "poster": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2005",
-   "genres": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt0032138",
-   "type": "movie",
-   "name": "The Wizard of Oz",
-   "poster": "https://image.tmdb.org/t/p/w500/uCC3j4pV9eOZwzDUWp2ilbcTf1f.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1939",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0319343",
-   "type": "movie",
-   "name": "Elf",
-   "poster": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "genres": [
-    "Comedy",
-    "Family",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt0073195",
-   "type": "movie",
-   "name": "Jaws",
-   "poster": "https://image.tmdb.org/t/p/w500/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1975",
-   "genres": [
-    "Horror",
-    "Thriller",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt7510222",
-   "type": "movie",
-   "name": "Despicable Me 4",
-   "poster": "https://image.tmdb.org/t/p/w500/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2024",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Action"
-   ]
-  },
-  {
-   "id": "tt0298148",
-   "type": "movie",
-   "name": "Shrek 2",
-   "poster": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2004",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
    ]
   },
   {
@@ -1130,68 +1260,16 @@
    ]
   },
   {
-   "id": "tt27613895",
+   "id": "tt15837338",
    "type": "movie",
-   "name": "GOAT",
-   "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+   "name": "PAW Patrol: The Mighty Movie",
+   "poster": "https://image.tmdb.org/t/p/w500/aTvePCU7exLepwg5hWySjwxojQK.jpg",
    "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt2576852",
-   "type": "movie",
-   "name": "The Tale of The Princess Kaguya",
-   "poster": "https://image.tmdb.org/t/p/w500/cQidJuA546OSSXKWXoiCeINDxuj.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2013",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt0087544",
-   "type": "movie",
-   "name": "Warriors of the Wind",
-   "poster": "https://image.tmdb.org/t/p/w500/tcrkfB8SRPQCgwI88hQScua6nxh.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1984",
+   "releaseInfo": "2023",
    "genres": [
     "Adventure",
     "Animation",
-    "Fantasy"
-   ]
-  },
-  {
-   "id": "tt2386490",
-   "type": "movie",
-   "name": "How to Train Your Dragon: The Hidden World",
-   "poster": "https://image.tmdb.org/t/p/w500/xvx4Yhf0DVH8G4LzNISpMfFBDy2.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2019",
-   "genres": [
-    "Animation",
-    "Family",
-    "Adventure"
-   ]
-  },
-  {
-   "id": "tt0312528",
-   "type": "movie",
-   "name": "The Cat in the Hat",
-   "poster": "https://image.tmdb.org/t/p/w500/uYYLz67e5xEQMsY858VSSCDsLU6.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2003",
-   "genres": [
-    "Fantasy",
-    "Adventure",
-    "Family"
+    "Comedy"
    ]
   },
   {
@@ -1204,83 +1282,6 @@
    "genres": [
     "Comedy",
     "Family"
-   ]
-  },
-  {
-   "id": "tt2953050",
-   "type": "movie",
-   "name": "Encanto",
-   "poster": "https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2021",
-   "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0118694",
-   "type": "movie",
-   "name": "In the Mood for Love",
-   "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2000",
-   "genres": [
-    "Drama",
-    "Romance"
-   ]
-  },
-  {
-   "id": "tt0092067",
-   "type": "movie",
-   "name": "Castle in the Sky",
-   "poster": "https://image.tmdb.org/t/p/w500/41XxSsJc5OrulP0m7TrrUeO2hoz.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1986",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Animation"
-   ]
-  },
-  {
-   "id": "tt0080684",
-   "type": "movie",
-   "name": "The Empire Strikes Back",
-   "poster": "https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1980",
-   "genres": [
-    "Adventure",
-    "Action",
-    "Science Fiction"
-   ]
-  },
-  {
-   "id": "tt32565993",
-   "type": "movie",
-   "name": "The Sheep Detectives",
-   "poster": "https://image.tmdb.org/t/p/w500/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "2026",
-   "genres": [
-    "Comedy",
-    "Mystery",
-    "Family"
-   ]
-  },
-  {
-   "id": "tt0107048",
-   "type": "movie",
-   "name": "Groundhog Day",
-   "poster": "https://image.tmdb.org/t/p/w500/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
-   "posterShape": "poster",
-   "releaseInfo": "1993",
-   "genres": [
-    "Romance",
-    "Fantasy",
-    "Comedy"
    ]
   }
  ]
